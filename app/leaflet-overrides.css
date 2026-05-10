@@ -1,0 +1,64 @@
+/* app/globals.css — add these to your existing globals */
+
+/* Leaflet overrides for dark theme */
+.leaflet-container {
+  background: #0d0d10 !important;
+}
+
+.leaflet-tile-pane {
+  opacity: 0.9;
+}
+
+/* Remove default popup styles */
+.leaflet-popup-content-wrapper {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  width: auto !important;
+}
+
+.leaflet-popup-tip-container {
+  display: none !important;
+}
+
+/* Zoom controls */
+.leaflet-control-zoom {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+}
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+  background: rgba(12, 12, 14, 0.92) !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  border: none !important;
+  font-size: 16px !important;
+  line-height: 30px !important;
+  width: 30px !important;
+  height: 30px !important;
+}
+
+.leaflet-control-zoom-in:hover,
+.leaflet-control-zoom-out:hover {
+  background: rgba(200, 169, 110, 0.15) !important;
+  color: #c8a96e !important;
+}
+
+/* Attribution */
+.leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.5) !important;
+  color: rgba(255, 255, 255, 0.2) !important;
+  font-size: 9px !important;
+}
+
+.leaflet-control-attribution a {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
